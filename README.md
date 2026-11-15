@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="bg5.gif" width="100%" alt="Banner">
+  <img src="bg6.png" width="100%" alt="Banner">
 </p>
 <p align="center">
   <a href="https://jayjayandcattos.netlify.app" target="_blank">
