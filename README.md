@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="bg6.png" width="100%" alt="Banner">
+  <img src="banner.jpg" width="100%" alt="Banner">
 </p>
 <p align="center">
   <a href="https://justin-dev.vercel.app" target="_blank">
