@@ -1,6 +1,9 @@
 # Local scratch space — never published
 _archive/
 
+# Assistant workspace data
+.workbuddy-ai/
+
 # OS junk
 .DS_Store
 Thumbs.db
