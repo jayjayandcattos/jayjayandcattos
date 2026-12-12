@@ -1,0 +1,7 @@
+# Local scratch space — never published
+_archive/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
