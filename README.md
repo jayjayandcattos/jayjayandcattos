@@ -4,4 +4,4 @@
   <a href="https://www.instagram.com/jayzee.gg/" target="_blank"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=jayjayandcattos&label=Profile_Views&color=000000&style=for-the-badge" alt="Profile Views"/>
-</p>
+  <img src="https://img.shields.io/github/stars/jayjayandcattos?label=Stars&color=000000&style=for-the-badge" alt="Stars Earned"/>
